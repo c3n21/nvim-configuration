@@ -1,23 +1,10 @@
 --- @type string[]
-local default_sources
-
-if nixCats('ai') then
-    default_sources = {
-        -- 'avante',
-        -- 'copilot',
-        'lsp',
-        'path',
-        'snippets',
-        'buffer',
-    }
-else
-    default_sources = {
-        'lsp',
-        'path',
-        'snippets',
-        'buffer',
-    }
-end
+local default_sources = {
+    'lsp',
+    'path',
+    'snippets',
+    'buffer',
+}
 
 require('blink.cmp').setup({
     fuzzy = {
@@ -172,19 +159,6 @@ require('blink.cmp').setup({
             lua = { inherit_defaults = true, 'lazydev' },
         },
         providers = {
-            avante = {
-                module = 'blink-cmp-avante',
-                name = 'Avante',
-                opts = {
-                    -- options for blink-cmp-avante
-                },
-            },
-            copilot = {
-                name = 'copilot',
-                module = 'blink-copilot',
-                score_offset = 100,
-                async = true,
-            },
             lazydev = {
                 name = 'LazyDev',
                 module = 'lazydev.integrations.blink',

@@ -115,21 +115,6 @@
         "type": "github"
       }
     },
-    "nixCats": {
-      "locked": {
-        "lastModified": 1787720571,
-        "narHash": "sha256-jvoTU61m2p2knJMIvDwWqkhf5CrmKCkiCO0KR3GIryw=",
-        "owner": "BirdeeHub",
-        "repo": "nixCats-nvim",
-        "rev": "8fcebab53bfe800b963e8db5e28b63baa65850d3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "BirdeeHub",
-        "repo": "nixCats-nvim",
-        "type": "github"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1797256537,
@@ -160,16 +145,16 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797472662,
-        "narHash": "sha256-XSzR4DMZDLTMLg/vXP6CuuVwZ/pHM0sn6Xw7+F7Lom0=",
-        "owner": "nixos",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
+        "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "da58b8b7242ea834cb25f50223364ca2fd6ddf50",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
-        "owner": "nixos",
-        "ref": "master",
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -203,6 +188,38 @@
       "original": {
         "owner": "yochem",
         "repo": "jq-playground.nvim",
+        "type": "github"
+      }
+    },
+    "plugins-lze": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797283145,
+        "narHash": "sha256-rxEK9yAfjDkT2XMOJaPrNgS7wpqTy0qlK5rpenAVsl0=",
+        "owner": "BirdeeHub",
+        "repo": "lze",
+        "rev": "7945e854f7fa7f9eb1da8fa1ca209cc62ba59059",
+        "type": "github"
+      },
+      "original": {
+        "owner": "BirdeeHub",
+        "repo": "lze",
+        "type": "github"
+      }
+    },
+    "plugins-lzextras": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797283165,
+        "narHash": "sha256-BZ8l/mHMLU78pasnTuYYV3pFVoboulS6Uj1yJDmVAEA=",
+        "owner": "BirdeeHub",
+        "repo": "lzextras",
+        "rev": "f8e89a63b1ceeb71ff20444a9e6db7e6ed88566b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "BirdeeHub",
+        "repo": "lzextras",
         "type": "github"
       }
     },
@@ -245,11 +262,13 @@
     "root": {
       "inputs": {
         "neovim-nightly-overlay": "neovim-nightly-overlay",
-        "nixCats": "nixCats",
         "nixpkgs": "nixpkgs_2",
         "plugins-jq-playground-nvim": "plugins-jq-playground-nvim",
+        "plugins-lze": "plugins-lze",
+        "plugins-lzextras": "plugins-lzextras",
         "plugins-mcphub-nvim": "plugins-mcphub-nvim",
-        "plugins-neorg-interim-ls": "plugins-neorg-interim-ls"
+        "plugins-neorg-interim-ls": "plugins-neorg-interim-ls",
+        "wrappers": "wrappers"
       }
     },
     "systems": {
@@ -264,6 +283,26 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "wrappers": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797338853,
+        "narHash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI=",
+        "owner": "nix-community",
+        "repo": "nix-wrapper-modules",
+        "rev": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nix-wrapper-modules",
         "type": "github"
       }
     }

@@ -83,7 +83,9 @@ local config = {
     -- Default for new branch name prompts
     initial_branch_name = '',
     -- Change the default way of opening neogit
-    kind = 'floating',
+    kind = 'tab',
+    -- switched to `tab` because of this issue https://github.com/NeogitOrg/neogit/pull/2058
+    -- kind = 'floating',
     -- Floating window style
     floating = {
         relative = 'editor',
